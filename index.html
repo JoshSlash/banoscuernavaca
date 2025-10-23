@@ -1,1 +1,100 @@
-..
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Meta Tags SEO Esenciales -->
+  <title>Mapa de Baños Gratuitos en Cuernavaca | Encuentra Baños Públicos Cerca de Ti</title>
+  <meta name="description" content="Mapa interactivo para encontrar baños públicos gratuitos en Cuernavaca. Ubicación en tiempo real, rutas caminando y horarios. Proyecto social de TEDyC.">
+  <meta name="keywords" content="baños gratuitos Cuernavaca, baños públicos, mapa baños, ubicación baños, servicios públicos Cuernavaca, TEDyC, baños Soriana, baños Walmart, baños Chedraui">
+  <meta name="author" content="TEDyC">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph para redes sociales -->
+  <meta property="og:title" content="Mapa de Baños Gratuitos en Cuernavaca">
+  <meta property="og:description" content="Encuentra baños públicos gratuitos en Cuernavaca con nuestro mapa interactivo en tiempo real">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tu-usuario.github.io/tu-repositorio">
+  <meta property="og:image" content="https://tu-usuario.github.io/tu-repositorio/images/logo.webp">
+  <meta property="og:site_name" content="Mapa Baños Gratuitos Cuernavaca">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mapa de Baños Gratuitos en Cuernavaca">
+  <meta name="twitter:description" content="Encuentra baños públicos gratuitos en Cuernavaca">
+  <meta name="twitter:image" content="https://tu-usuario.github.io/tu-repositorio/images/logo.webp">
+  
+  <!-- Schema.org markup para Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Mapa de Baños Gratuitos Cuernavaca",
+    "description": "Mapa interactivo para encontrar baños públicos gratuitos en Cuernavaca",
+    "url": "https://tu-usuario.github.io/tu-repositorio",
+    "applicationCategory": "UtilityApplication",
+    "operatingSystem": "Any",
+    "author": {
+      "@type": "Organization",
+      "name": "TEDyC"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "MXN"
+    }
+  }
+  </script>
+
+  <!-- Enlaces a recursos -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" type="image/webp" href="images/logo.webp">
+  <link rel="canonical" href="https://tu-usuario.github.io/tu-repositorio">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC-08JotqfsjX5UtlMBBPUnAtCjx4ZY4XY&callback=initMap" async defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <img src="images/logo.webp" alt="Logo Mapa de Baños Gratuitos Cuernavaca - Proyecto TEDyC" class="logo">
+      <h1>Mapa de baños gratuitos en Cuernavaca</h1>
+    </div>
+  </header>
+
+  <main>
+    <div id="map"></div>
+    <div class="main-buttons">
+      <button id="btn-sugerir" onclick="abrirFormulario()">🚻 Sugerir un baño</button>
+      <div class="action-buttons">
+        <button id="btn-dark-mode" class="action-btn" aria-label="Activar modo oscuro">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="https://www.instagram.com/tedyc_/" target="_blank" class="action-btn" aria-label="Síguenos en Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <p>Proyecto social - Creada por <strong>TEDyC</strong> ❤️</p>
+      <div class="footer-buttons">
+        <form action="https://www.paypal.com/donate" method="post" target="_top" class="paypal-form">
+          <input type="hidden" name="hosted_button_id" value="NS6BLKWWQHXJL" />
+          <button type="submit" class="paypal-donate-btn">
+            <img src="https://www.paypalobjects.com/es_XC/i/btn/btn_donate_LG.gif" alt="Donar con PayPal para apoyar el proyecto" />
+          </button>
+          <img alt="" border="0" src="https://www.paypal.com/es_MX/i/scr/pixel.gif" width="1" height="1" />
+        </form>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
