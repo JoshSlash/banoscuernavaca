@@ -1,0 +1,254 @@
+/* Importación de la fuente Montserrat */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #2E86AB;
+  --secondary-color: #A23B72;
+  --accent-color: #F18F01;
+  --light-color: #F7F9FC;
+  --dark-color: #2D3047;
+  --text-color: #333333;
+  --bg-color: #ffffff;
+  --header-bg: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  --footer-bg: var(--dark-color);
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode {
+  --primary-color: #3A9BC7;
+  --secondary-color: #B84F8A;
+  --accent-color: #FFA726;
+  --light-color: #1E1E2E;
+  --dark-color: #121212;
+  --text-color: #E0E0E0;
+  --bg-color: #2D2D3A;
+  --header-bg: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  --footer-bg: var(--dark-color);
+  --shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  text-align: center;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+header {
+  background: var(--header-bg);
+  color: white;
+  padding: 1rem 0;
+  box-shadow: var(--shadow);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.logo {
+  height: 60px;
+  margin-right: 15px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+h1 {
+  font-weight: 600;
+  font-size: 1.8rem;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+#map {
+  width: 100%;
+  height: 500px;
+  border: none;
+  box-shadow: var(--shadow);
+  border-radius: 8px;
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+.main-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 1rem auto;
+  max-width: 1200px;
+  flex-wrap: wrap;
+}
+
+#btn-sugerir {
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: linear-gradient(to right, var(--accent-color), #FF9F1C);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  font-family: 'Montserrat', sans-serif;
+}
+
+#btn-sugerir:hover {
+  background: linear-gradient(to right, #E07B00, #FF9F1C);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.action-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.action-btn:hover {
+  background: linear-gradient(135deg, #2678A0, #8C2F5D);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+  background-color: var(--footer-bg);
+  padding: 20px;
+  color: white;
+  margin-top: 2rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* Estilos para el botón de PayPal */
+.paypal-form {
+  display: inline-block;
+  margin: 0;
+  padding: 0;
+}
+
+.paypal-donate-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  display: inline-block;
+  border-radius: 1px;
+  overflow: hidden;
+}
+
+.paypal-donate-btn:hover {
+  transform: translateY(-2px);
+}
+
+.paypal-donate-btn img {
+  display: block;
+  height: 30px;
+  width: auto;
+  background: transparent;
+}
+
+/* Modo oscuro para PayPal */
+body.dark-mode .paypal-donate-btn img {
+  filter: brightness(0.9) contrast(1.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .logo {
+    margin-right: 0;
+    margin-bottom: 10px;
+    height: 50px;
+  }
+  
+  h1 {
+    font-size: 1.4rem;
+  }
+  
+  #map {
+    height: 400px;
+  }
+  
+  .main-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .footer-content {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}
+/* Estilos para el botón de ubicación en el mapa */
+.custom-map-control-button {
+  background-color: #00ADB5;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 15px;
+  margin: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+}
+
+.custom-map-control-button:hover {
+  background-color: #008A91;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+/* Estilos para las ventanas de información */
+.gm-style-iw {
+  font-family: 'Montserrat', sans-serif !important;
+}
+
+.gm-style-iw button {
+  font-family: 'Montserrat', sans-serif !important;
+}
